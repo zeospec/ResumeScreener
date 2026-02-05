@@ -1,0 +1,315 @@
+# ==================================
+# Resume Screener - Git Ignore File
+# ==================================
+
+# Environment Variables
+# CRITICAL: Never commit API keys or secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+backend/.env
+backend/.env.*
+
+# Firebase Configuration
+# WARNING: Contains API keys - users should create their own
+js/services/firebase-config.js
+.firebase/
+.firebaserc
+firebase-debug.log*
+firebase-debug.*.log*
+.dataconnect/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Diagnostic/Debug Files
+# These should not be committed
+diagnose-data.js
+emergency-fix.js
+debug-*.js
+test-*.html
+
+# Runtime Data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Node.js Dependencies
+node_modules/
+jspm_packages/
+
+# Build Output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.output/
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+test-results/
+playwright-report/
+
+# Optional npm/yarn cache
+.npm/
+.yarn/
+.pnp.*
+.yarn-integrity
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Package Manager
+# Uncomment if you want to ignore lock files
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Output of npm pack
+*.tgz
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+.directory
+
+# IDE and Editor Files
+# Visual Studio Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Claude Code / AI Assistants
+.claude/
+.cursor/
+.aider*
+
+# JetBrains IDEs (IntelliJ, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Emacs
+\#*\#
+.\#*
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Compiled binary addons
+build/Release
+*.node
+
+# Directory for instrumented libs
+lib-cov
+
+# Grunt intermediate storage
+.grunt
+
+# Bower dependency directory
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Local Development
+.local/
+local/
+.scratch/
+scratch/
+
+# Database files (if using local DB)
+*.sqlite
+*.sqlite3
+*.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Documentation builds
+docs/_build/
+site/
+
+# Python (if any Python tools are used)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Java (if any Java tools are used)
+*.class
+*.jar
+*.war
+*.ear
+
+# Deployment
+.vercel
+.netlify
+.serverless/
+.fusebox/
+
+# Storybook
+storybook-static/
+
+# TernJS
+.tern-port
+
+# Stores VSCode versions used for testing
+.vscode-test
+
+# Yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Next.js
+.next/
+out/
+
+# Gatsby
+.cache/
+public/
+
+# Nuxt.js
+.nuxt/
+dist/
+
+# Serverless directories
+.serverless/
+
+# FuseBox
+.fusebox/
+
+# DynamoDB Local
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# IntelliJ
+out/
+
+# mpeltonen/sbt-idea plugin
+.idea_modules/
+
+# JIRA plugin
+atlassian-ide-plugin.xml
+
+# Crashlytics plugin (for Android Studio and IntelliJ)
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# Custom - Project Specific
+# Add any project-specific files or directories here
+
+# Sample/Test Resumes (if you don't want them in repo)
+# test-resumes/
+# sample-data/
+
+# User uploaded resumes (should never be committed)
+uploads/
+resumes/
+candidates/
+
+# Exported reports (optional)
+# exports/
+# reports/
+
+# Local settings override
+.claude/settings.local.json
+.firebaserc
+.firebaserc

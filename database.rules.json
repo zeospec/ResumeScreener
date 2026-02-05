@@ -1,0 +1,32 @@
+{
+  "rules": {
+    "users": {
+      "$userId": {
+        ".read": "auth != null && auth.uid == $userId",
+        ".write": "auth != null && auth.uid == $userId",
+        "roles": {
+          ".indexOn": ["name", "createdAt"]
+        },
+        "resumes": {
+          ".indexOn": ["uploadedAt", "roleId", "fileName"]
+        }
+      }
+    },
+    "shared": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      "learning": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      },
+      "vectors": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      },
+      "aiHistory": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    }
+  }
+}
